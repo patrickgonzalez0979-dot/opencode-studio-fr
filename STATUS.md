@@ -6,7 +6,7 @@
 - [x] Pack V1 créé (README, INSTALL, OFFER, workflows, skills, scripts)
 - [x] PDF guide complet généré sur le Bureau Windows
 - [x] Git initialisé + 1er commit fait
-- [ ] Repo GitHub public créé et poussé
+- [x] Repo GitHub public créé (push en attente d'authentification)
 - [ ] Contact + lien de paiement ajoutés
 - [ ] Démo (capture/gif) ajoutée
 - [ ] 3 posts publiés
@@ -23,7 +23,7 @@
 - [x] Git commit initial (branche `main`)
 
 ## 🔔 BLOQUÉ — Action requise (toi)
-1. **GitHub** : créer le repo public `opencode-studio-fr` sur https://github.com/new (sans README). Puis me donner ton pseudo GitHub.
+1. **GitHub PUSH (bloquant)** : exécute la commande de push ci-dessous dans ton terminal (GitHub te demandera de t’authentifier).
 2. **Contact** : me donner ton contact (email / Telegram / Discord / WhatsApp).
 3. **Paiement** : me donner ton lien de paiement (PayPal.me, Stripe, Ko-fi, ou "paiement manuel").
 4. **Démo** : faire une capture d'écran (Win+Shift+S) d'un workflow OpenCode et la sauver dans `marketing/demo.png`.
