@@ -28,5 +28,10 @@ Mettre en place un assistant OpenCode **prêt à l’emploi** pour produire du c
 - Pas de promesse de revenus.
 - Pas d’automatisation de spam/publication trompeuse.
 
+## Contact / Paiement (à compléter)
+- **Contact** : [À REMPLACER — email / Telegram / Discord]
+- **Paiement setup 49€** : [À REMPLACER — lien]
+- **Abonnement support 15€/mois** : [À REMPLACER — lien]
+
 ## Appel à action
-Message/commande : “SETUP OPENCODE” + votre niche (créateur ou e-com) + votre objectif.
+Envoie “SETUP OPENCODE” + ta niche (créateur ou e-com) + ton objectif.

@@ -56,6 +56,13 @@ Le logiciel/outillage reste basé sur OpenCode ; la valeur vendue = **mise en pl
 
 Voir `OFFER.md`.
 
+## Contact / Achat
+- **Contact** : [À REMPLACER — email / Telegram / Discord]
+- **Paiement** : [À REMPLACER — PayPal.me / Stripe / Ko-fi / manuel]
+- **Demande** : envoie “SETUP OPENCODE” + ta niche (créateur ou e-com) + ton objectif.
+
+> ⚠️ Placeholders à remplacer avant publication (je peux le faire dès que tu me donnes les infos).
+
 ## Limites & bonnes pratiques
 - Vérifiez toujours les faits/chiffres générés (prix, claims, juridique).
 - N’automatisez pas la publication/spam : gardez une validation humaine.
