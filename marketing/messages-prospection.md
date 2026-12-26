@@ -10,7 +10,7 @@ Salut [Prénom], tu utilises une IA pour ton contenu/e-commerce ? J’ai créé 
 Si tu veux, je te l’installe et je l’adapte à ta niche pour 49€. Intéressé(e) ?
 
 ## DM 3 — relance douce
-Hey [Prénom], je te partage juste la démo de mon pack OpenCode pour [niche] : [LIEN GITHUB]
+Hey [Prénom], je te partage juste la démo de mon pack OpenCode pour [niche] : https://github.com/patrickgonzalez0979-dot/opencode-studio-fr
 Si tu veux la version installée/adaptée pour toi, je peux m’en occuper (49€). 
 
 ## Réponse si “oui”
@@ -19,4 +19,5 @@ Top. Je te propose ça :
 - adapté à ta niche [Niche]
 - 1 workflow sur mesure
 Tarif : 49€ (one-shot). Option support/mises à jour : 15€/mois.
+Contact : patrickgonzalez0979@gmail.com. Paiement Skrill (EUR).
 On commence quand ? Tu es sur Windows/Mac/Linux ?
