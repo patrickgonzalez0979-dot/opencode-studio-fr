@@ -1,36 +1,30 @@
 # STATUS — OpenCode Studio (FR)
 
-> Ce fichier est le tableau de bord du projet. 1 projet. 1 objectif. V1 finie = on s'arrête.
+> Tableau de bord du projet. 1 projet. 1 objectif. V1 finie = on s'arrête.
 
 ## Objectif V1 (FINI quand tout est coché)
 - [x] Pack V1 créé (README, INSTALL, OFFER, workflows, skills, scripts)
 - [x] PDF guide complet généré sur le Bureau Windows
-- [x] Git initialisé + 1er commit fait
-- [x] Repo GitHub public créé (push en attente d'authentification)
-- [ ] Contact + lien de paiement ajoutés
-- [ ] Démo (capture/gif) ajoutée
+- [x] Git initialisé + commits sur `main`
+- [x] Repo GitHub public créé ET poussé
+- [x] Contact intégré (`patrickgonzalez0979@gmail.com`)
+- [x] Moyen de paiement intégré : **Skrill (EUR)** — 49€ one-shot + 15€/mois
+- [ ] Démo (capture/gif) ajoutée — exemple texte déjà fourni
 - [ ] 3 posts publiés
 - [ ] 3 messages de prospection envoyés
 
 ## Fait par l'IA
-- [x] Squelette projet complet
-- [x] 10 skills sélectionnés (contenu + e-commerce)
-- [x] 5 workflows prêts à copier-coller
-- [x] 3 posts de lancement rédigés
-- [x] Script d'installation `scripts/install-pack.sh`
-- [x] Script de vérification `scripts/check.sh`
-- [x] .gitignore + LICENSE MIT
-- [x] Git commit initial (branche `main`)
+- [x] Squelette projet complet + 10 skills + 5 workflows
+- [x] 3 posts + 3 DM + script démo + exemple de résultat rempli
+- [x] Guide Stripe (plan B) + guide payment neutre dans README/OFFER
+- [x] .gitignore + LICENSE MIT + scripts/check.sh + STATUS.md
+- [x] vrai lien GitHub intégré partout
 
 ## 🔔 BLOQUÉ — Action requise (toi)
-1. **GitHub PUSH (bloquant)** : exécute la commande de push ci-dessous dans ton terminal (GitHub te demandera de t’authentifier).
-2. **Contact** : me donner ton contact (email / Telegram / Discord / WhatsApp).
-3. **Paiement** : me donner ton lien de paiement (PayPal.me, Stripe, Ko-fi, ou "paiement manuel").
-4. **Démo** : faire une capture d'écran (Win+Shift+S) d'un workflow OpenCode et la sauver dans `marketing/demo.png`.
-5. **Publication** : publier les 3 posts (`marketing/posts-lancement.md`) sur ton canal.
-6. **Prospection** : envoyer 3 DM personnalisés (`marketing/messages-prospection.md`).
+1. **Push final** : exécuter l'unique `git push` ci-dessous.
+2. **Publication** : publier les 3 posts (`marketing/posts-lancement.md`).
+3. **Prospection** : envoyer 3 DM (`marketing/messages-prospection.md`).
+4. **Optionnel** : capture d'écran réelle en `marketing/demo.png`.
 
-## Prochaine action IA (dès que tu réponds)
-- Dès que tu me donnes ton pseudo GitHub → je te donne les 2 commandes push exactes (et je prépare le README avec le bon lien).
-- Dès que tu me donnes contact + paiement → j'intègre tout dans README/OFFER et je commit.
-- Dès que la démo est ajoutée → je commit/push et finalise le lancement.
+## Prochaine action IA
+- Tout est intégré et commité. Plus qu'un `git push`, puis publication + prospection.

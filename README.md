@@ -22,6 +22,7 @@ Pack **prêt à l’emploi** pour utiliser OpenCode comme assistant de travail (
    - `cp pack/AGENTS.md ~/.config/opencode/AGENTS.md` (ou adaptez le vôtre)
 3. Ouvrir OpenCode dans votre dossier de travail : `opencode`
 4. Lancer un workflow (voir `pack/workflows/`).
+5. Besoin d’un exemple concret ? Voir `marketing/exemple-resultat.md`.
 
 Voir `INSTALL.md` pour le détail.
 
@@ -45,6 +46,11 @@ opencode-studio-fr/
     workflows/       # prompts prêts à l’emploi
   marketing/
     posts-lancement.md
+    messages-prospection.md
+    exemple-resultat.md
+    demo-script.md
+  STATUS.md
+  LICENSE
   scripts/
     install-pack.sh
 ```
@@ -57,11 +63,11 @@ Le logiciel/outillage reste basé sur OpenCode ; la valeur vendue = **mise en pl
 Voir `OFFER.md`.
 
 ## Contact / Achat
-- **Contact** : [À REMPLACER — email / Telegram / Discord]
-- **Paiement** : [À REMPLACER — PayPal.me / Stripe / Ko-fi / manuel]
+- **Contact** : **patrickgonzalez0979@gmail.com**
+- **Paiement** : **Skrill (EUR)** — demande de paiement envoyée par email après contact. Facture sur demande.
 - **Demande** : envoie “SETUP OPENCODE” + ta niche (créateur ou e-com) + ton objectif.
 
-> ⚠️ Placeholders à remplacer avant publication (je peux le faire dès que tu me donnes les infos).
+> Aucun identifiant de compte bancaire ou de wallet n’est publié ici : les détails Skrill sont envoyés par email après contact.
 
 ## Limites & bonnes pratiques
 - Vérifiez toujours les faits/chiffres générés (prix, claims, juridique).
@@ -69,4 +75,4 @@ Voir `OFFER.md`.
 - Respectez les CGU des plateformes (réseaux sociaux, marketplaces, fournisseurs de modèles).
 
 ## Licence
-À définir (MIT conseillé pour le pack public).
+MIT — voir `LICENSE`.
